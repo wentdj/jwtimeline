@@ -80,7 +80,7 @@ export function AppShell({ path, children }: AppShellProps) {
 
       <div className="main-column">
         <header className="topbar">
-          <div className="topbar__trail"><span>RESEARCH ARCHIVE</span><span className="topbar__separator">/</span><strong>{path === '/' ? 'Overview' : navigation.find((item) => item.path === path)?.label ?? 'Explorer'}</strong></div>
+          <div className="topbar__trail"><span>RESEARCH ARCHIVE</span><span className="topbar__separator">/</span><strong>{path === '/' ? 'Overview' : navigation.find((item) => item.path === path || path.startsWith(`${item.path}/`))?.label ?? 'Explorer'}</strong></div>
           <div className="topbar__status"><span className="status-dot" />PUBLIC ARCHIVE</div>
         </header>
         <main className="page-content">{children}</main>

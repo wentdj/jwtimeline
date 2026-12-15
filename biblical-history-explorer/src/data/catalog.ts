@@ -9,6 +9,9 @@ export type ResearchClaim = {
   certainty: 'established' | 'approximate' | 'uncertain' | 'undetermined'
   evidenceType: string
   researchStatus: ResearchStatus
+  note?: string
+  sources: { sourceId: string; locator: Record<string, string | number> }[]
+  approval?: { reviewer: string; date: string; rationale?: string }
 }
 
 export type ResearchRecord = {

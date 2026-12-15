@@ -104,7 +104,7 @@
       {
         "id": "claim-adam-birth",
         "subject": "adam",
-        "predicate": "birth-date",
+        "predicate": "creation-date",
         "valueType": "date",
         "value": {
           "kind": "exact",
@@ -135,7 +135,7 @@
             "sourceId": "source-study-3",
             "locator": {
               "type": "other",
-              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+              "text": "Paragraph 12 and the chart 'Outstanding Historical Dates' — Adam's creation in 4026 B.C.E."
             }
           },
           {
@@ -204,7 +204,7 @@
             "sourceId": "source-study-3",
             "locator": {
               "type": "other",
-              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+              "text": "Chart 'Outstanding Historical Dates' — Adam's death in 3096 B.C.E."
             }
           },
           {
@@ -272,7 +272,7 @@
             "sourceId": "source-study-3",
             "locator": {
               "type": "other",
-              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+              "text": "Chart 'Outstanding Historical Dates' — Adam's lifespan of 930 years."
             }
           },
           {
@@ -359,6 +359,16 @@
               "chapter": 2,
               "verseStart": 18,
               "verseEnd": 23
+            }
+          },
+                   {
+            "sourceId": "source-genesis-3-20",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 3,
+              "verseStart": 20,
+              "verseEnd": 20
             }
           }
         ],
@@ -1622,7 +1632,7 @@
               "book": "Genesis",
               "chapter": 11,
               "verseStart": 10,
-              "verseEnd": 11
+              "verseEnd": 26
             }
           }
         ],

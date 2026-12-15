@@ -15,6 +15,10 @@ export type IconName =
   | 'spark'
   | 'compass'
   | 'close'
+  | 'zoom-in'
+  | 'zoom-out'
+  | 'chevron-left'
+  | 'chevron-right'
 
 type IconProps = SVGProps<SVGSVGElement> & { name: IconName; size?: number }
 
@@ -33,6 +37,10 @@ const paths: Record<IconName, ReactNode> = {
   spark: <><path d="m12 2 1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9z" /><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z" /></>,
   compass: <><circle cx="12" cy="12" r="9" /><path d="m15.7 8.3-2.1 5.3-5.3 2.1 2.1-5.3z" /></>,
   close: <><path d="m6 6 12 12M18 6 6 18" /></>,
+  'zoom-in': <><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 4.5 4.5M10.8 7.5v6.6M7.5 10.8h6.6" /></>,
+  'zoom-out': <><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 4.5 4.5M7.5 10.8h6.6" /></>,
+  'chevron-left': <><path d="m15 18-6-6 6-6" /></>,
+  'chevron-right': <><path d="m9 18 6-6-6-6" /></>,
 }
 
 export function Icon({ name, size = 20, ...props }: IconProps) {

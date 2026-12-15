@@ -71,4 +71,36 @@ These limitations do not prevent the migrated starter records from validating. R
 ### D-013 — Foundation visual scope
 
 - **Decision:** Use responsive CSS layouts and clearly labeled artwork/map placeholders. Do not add historical images or implement the timeline, family graph, or map visualizations in the foundation milestone.
-- **Status:** Implemented in Milestone 3; those features remain future milestones.
+- **Status:** Implemented in Milestone 3. Timeline interactions were added in Milestone 4; the family graph and maps remain future milestones.
+
+### D-014 — Separate calendar and relative chronology views
+
+- **Decision:** Put absolute dates on the horizontal BCE/CE axis and keep sequence-only dates in a separate order view. Explicit unknown dates use an unplaced lane. No placeholder calendar positions are assigned.
+- **BCE/CE mapping:** Convert each nonzero signed year to an integer index with `BCE y → y + 1`, `CE y → y`; 1 BCE maps to index 0 and 1 CE to index 1. Month/day subdivide a recorded year visually. The UI does not perform calendar conversion.
+- **Uncertainty:** Ranges and regnal uncertainty ranges render as bands. Approximate before/after/about claims use the stated tolerance when present; without a tolerance, the marker remains visibly approximate without invented bounds. Claim certainty also affects styling.
+- **Status:** Implemented in Milestone 4 and covered by unit tests.
+
+### D-015 — Timeline tracks and approved relationships
+
+- **Decision:** Timeline tracks are reusable and are assembled only from records/claims admitted by the public catalog. Events enter world-history or JW-history tracks only through approved `timeline-track` claims. Period expansion requires an approved period entity-reference claim. Sequence edges are rendered only when their referenced sequence claim and endpoint records are approved/public.
+- **People:** Lifespan start dates can come from approved birth-date claims or an approved life-start link to a public event. A verified `lifeStart.kind` of `creation` or `other` uses the linked event date; no universal birth assumption is made. Unknown and missing endpoints remain open and distinct.
+- **Status:** Implemented in Milestone 4. No schema or research record changes were made.
+
+### D-016 — Timeline test fixtures stay outside production
+
+- **Decision:** Keep synthetic timeline records inside `scripts/timeline.test.mjs`; compile the pure TypeScript timeline model into a temporary directory for Node's test runner. The Vite app does not import those fixtures.
+- **Status:** Implemented in Milestone 4; tests pass and the production build contains no fixture content.
+
+### D-017 — Independently approved relationship records drive family views
+
+- **Decision:** Build profile and family connections only from public person records and separately approved relationship records with an approved `relationship-type` claim. Do not infer a sibling or other connection from a shared parent or a claim on a person's profile. Anonymous endpoints retain a generic unnamed/unidentified label and never receive a fabricated profile link.
+- **Evidence:** Display each relationship claim's evidence type, certainty, note and source locations. Direct statements remain distinguishable from Biblical calculation/deduction.
+- **Conflict handling:** Suppress both sides of a detected contradictory full/half sibling pair or father/mother role pair and issue a review warning; do not select a preferred assertion.
+- **Status:** Implemented in Milestone 5; no schema or research records changed.
+
+### D-018 — Approved facts and relationship exploration UI
+
+- **Decision:** Build the directory, profile facts, aliases, associations, citations and family canvas from approved claims only. Do not present missing fields as facts. Use labeled artwork placeholders. Profiles link to the timeline only when an approved calendar position exists; creation life starts use their approved linked event date when available.
+- **Family navigation:** Render ancestors and descendants recursively with a four-level limit and 40-item branch batches, preserving route/focus context and allowing users to center on a linked person.
+- **Test isolation:** Keep synthetic person/relationship fixtures in `scripts/people.test.mjs`, compiled for tests only; production imports no fixtures.
+- **Status:** Implemented in Milestone 5; public dataset still contains no approved content.

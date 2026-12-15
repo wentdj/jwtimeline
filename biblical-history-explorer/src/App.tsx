@@ -4,7 +4,10 @@ import { ArtworkPlaceholder } from './components/ArtworkPlaceholder'
 import { EmptyState } from './components/EmptyState'
 import { Icon } from './components/Icon'
 import { RecordCard } from './components/RecordCard'
+import { TimelineExplorer } from './components/TimelineExplorer'
+import { FamilyTreeExplorer, PeopleDirectory, PersonProfile } from './components/PeopleExplorer'
 import { displayValue, loadPublicCatalog, type PublicRecord } from './data/catalog'
+import { personName } from './people/personData'
 
 type CatalogState = {
   records: PublicRecord[]
@@ -31,13 +34,13 @@ const sections: Record<string, SectionConfig> = {
   },
   '/people': {
     path: '/people', title: 'People', eyebrow: 'PROFILES', kind: 'person',
-    description: 'Profiles built from individually reviewed and approved claims.',
+    description: 'Search and explore individual profiles built only from approved, source-linked claims.',
     emptyTitle: 'People profiles will appear here',
     emptyDescription: 'No person records are approved for public display yet.',
   },
   '/family-tree': {
     path: '/family-tree', title: 'Family Tree', eyebrow: 'RELATIONSHIPS', kind: 'relationship',
-    description: 'A sourced index of family relationships. Interactive diagrams are planned for a later milestone.',
+    description: 'Move through ancestors, descendants, spouses, siblings, and other explicitly identified family links.',
     emptyTitle: 'Family relationships are not published yet',
     emptyDescription: 'No relationship records are approved for public display yet.',
   },
@@ -166,8 +169,23 @@ function HomePage({ records, loading }: { records: PublicRecord[]; loading: bool
   )
 }
 
-function SectionPage({ section, records, loading }: { section: SectionConfig; records: PublicRecord[]; loading: boolean }) {
+function SectionPage({ section, records, loading, timelineFocusId }: { section: SectionConfig; records: PublicRecord[]; loading: boolean; timelineFocusId?: string }) {
   const content = records.filter((record) => record.kind === section.kind)
+
+  if (section.path === '/timeline') return <>
+    <PageHeading eyebrow={section.eyebrow} title={section.title} description={section.description} />
+    {loading ? <div className="loading-panel" role="status">Loading the approved archive…</div> : <TimelineExplorer records={records} focusId={timelineFocusId} />}
+  </>
+
+  if (section.path === '/people') return <>
+    <PageHeading eyebrow={section.eyebrow} title={section.title} description={section.description} />
+    {loading ? <div className="loading-panel" role="status">Loading the approved archive…</div> : <PeopleDirectory records={records} />}
+  </>
+
+  if (section.path === '/family-tree') return <>
+    <PageHeading eyebrow={section.eyebrow} title={section.title} description={section.description} />
+    {loading ? <div className="loading-panel" role="status">Loading the approved archive…</div> : <FamilyTreeExplorer records={records} initialPersonId={undefined} />}
+  </>
 
   return (
     <>
@@ -184,8 +202,6 @@ function SectionPage({ section, records, loading }: { section: SectionConfig; re
       ) : (
         <EmptyState title={section.emptyTitle} description={section.emptyDescription} />
       )}
-      {section.path === '/timeline' && <div className="section-placeholder"><Icon name="timeline" size={18} /><span>Interactive chronology tools will arrive in a later milestone.</span></div>}
-      {section.path === '/family-tree' && <div className="section-placeholder"><Icon name="family" size={18} /><span>Family diagrams are planned separately; this foundation keeps relationships source-linked.</span></div>}
       {section.path === '/maps' && <ArtworkPlaceholder label="Map workspace" className="map-placeholder" />}
     </>
   )
@@ -239,9 +255,21 @@ export default function App() {
     return () => { active = false }
   }, [])
 
+  const timelineFocusId = path.startsWith('/timeline/') ? decodeURIComponent(path.slice('/timeline/'.length)) : undefined
+  const personId = path.startsWith('/people/') ? decodeURIComponent(path.slice('/people/'.length)) : undefined
+  const familyRootId = path.startsWith('/family-tree/') ? decodeURIComponent(path.slice('/family-tree/'.length)) : undefined
+  const routeSection = path.startsWith('/timeline/') ? sections['/timeline']
+    : path.startsWith('/family-tree/') ? sections['/family-tree']
+      : sections[path]
+
   const page = path === '/' ? <HomePage records={catalog.records} loading={catalog.loading} />
     : path === '/search' ? <SearchPage records={catalog.records} loading={catalog.loading} />
-      : sections[path] ? <SectionPage section={sections[path]} records={catalog.records} loading={catalog.loading} />
+      : personId && !catalog.loading ? (() => {
+        const person = catalog.records.find((record) => record.kind === 'person' && record.id === personId)
+        return person ? <><PageHeading eyebrow="PERSON PROFILE" title={personName(person)} description="Approved identity facts, life information, family connections, and supporting source locations." /><PersonProfile person={person} records={catalog.records} /></> : <NotFoundPage />
+      })()
+      : routeSection && !catalog.loading && familyRootId ? <><PageHeading eyebrow="FAMILY TREE" title="Family connections" description="Explore approved relationships around this individual." /><FamilyTreeExplorer records={catalog.records} initialPersonId={familyRootId} /></>
+        : routeSection ? <SectionPage section={routeSection} records={catalog.records} loading={catalog.loading} timelineFocusId={timelineFocusId} />
         : <NotFoundPage />
 
   return (

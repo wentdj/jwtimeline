@@ -381,8 +381,8 @@
         "predicate": "relationship-type",
         "valueType": "text",
         "value": "full-brother",
-        "certainty": "established",
-        "evidenceType": "biblical-calculation",
+        "certainty": "uncertain",
+        "evidenceType": "editorial-inference",
         "sources": [
           {
             "sourceId": "source-genesis-4",

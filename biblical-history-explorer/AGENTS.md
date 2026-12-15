@@ -22,7 +22,7 @@ Build Biblical History Explorer as a static, expandable visual encyclopaedia. Ke
 - Publish only claims whose own status is `approved` and whose containing record is also `approved`; record approval never promotes a claim.
 - Preserve unknown dates as unknown and support relative ordering independently of calendar dates. BCE/CE handling must skip year zero; preserve original date expressions where available.
 - Keep changes small and update `PROJECT_PLAN.md`, `PROGRESS.md` and `DECISIONS.md` when project direction or milestone state changes.
-- Implement only the application milestones the user has approved; the current approval covers the website foundation described in `PROJECT_PLAN.md`, not later visualizations or research expansion.
+- Implement only the application milestones the user has approved; Milestones 3 and 4 were accepted, and Milestone 5 is complete for user review. Do not infer approval for later visualizations or research expansion.
 
 ## Current status
-The v1.0.0 data contract, validator and starter migration are complete. Milestone 3 establishes the React/TypeScript static-site foundation; later timeline and family visualizations remain out of scope until requested. See `PROGRESS.md` for validation and next action.
+The v1.0.0 data contract, validator and starter migration are complete. Milestones 3 and 4 were accepted; Milestone 5 adds people profiles and family exploration and awaits user review. Do not begin later milestones unless the user requests them; see `PROGRESS.md` for the current status and next action.

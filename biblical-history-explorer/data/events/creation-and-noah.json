@@ -120,7 +120,7 @@
             "sourceId": "source-study-3",
             "locator": {
               "type": "other",
-              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+              "text": "Paragraph 12 — the calculation dating Adam's creation to 4026 B.C.E."
             }
           },
           {
@@ -292,10 +292,17 @@
               "verseStart": 1,
               "verseEnd": 10
             }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Chart of Outstanding Historical Dates — 'b. 3896 B.C.E., Cain slays Abel'"
+            }
           }
         ],
         "researchStatus": "draft",
-        "note": "The event occurred before Seth's birth, but its exact calendar date is not stated."
+        "note": "The JW chronology chart places this event before 3896 B.C.E. The exact calendar date is not stated."
       }
     ],
     "data": {
@@ -372,7 +379,7 @@
             "sourceId": "source-study-3",
             "locator": {
               "type": "other",
-              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+              "text": "Paragraph 11 — the calculation dating the beginning of the Deluge to 2370 B.C.E."
             }
           },
           {

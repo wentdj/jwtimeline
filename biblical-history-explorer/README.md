@@ -22,6 +22,12 @@ Run the research data validator separately:
 python scripts/validate_data.py
 ```
 
+Run timeline chronology and interaction-model checks:
+
+```sh
+npm test
+```
+
 ## Navigation
 
 Routes use URL fragments so direct section links work on static GitHub Pages hosting without server-side rewrite configuration:
@@ -42,7 +48,7 @@ The Vite base path uses `/` locally. GitHub Actions builds derive `/<repository>
 
 The UI filters records at the data adapter boundary. A record appears only when `researchStatus` is `approved` and it has at least one approved claim. Display titles, descriptions, dates and search text are taken from approved claim values; entity payload fields are not used as public factual content. Invalid record shapes are excluded and produce a non-content warning. JSON syntax errors stop the production build rather than silently shipping partial data.
 
-Artwork areas are CSS placeholders clearly labeled as such. No historical claims are seeded into placeholder pages, and no complex timeline or family-tree visualization is included in this milestone.
+Artwork areas are CSS placeholders clearly labeled as such. No historical claims are seeded into placeholder pages. The timeline foundation is documented under Milestone 4; the family-tree visualization remains future work.
 
 ## Project files
 
