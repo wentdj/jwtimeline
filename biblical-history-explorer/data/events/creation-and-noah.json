@@ -1,0 +1,629 @@
+[
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "event",
+    "id": "event-universe-creation",
+    "researchStatus": "reviewed",
+    "claims": [
+      {
+        "id": "claim-event-universe-creation-description",
+        "subject": "event-universe-creation",
+        "predicate": "description",
+        "valueType": "text",
+        "value": "The Bible opens by describing God's creation of the heavens and the earth.",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 1,
+              "verseStart": 1
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-event-universe-creation-date",
+        "subject": "event-universe-creation",
+        "predicate": "event-date",
+        "valueType": "date",
+        "value": {
+          "kind": "unknown",
+          "certainty": "undetermined"
+        },
+        "certainty": "undetermined",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 1,
+              "verseStart": 1
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "title": "Creation of the heavens and the earth",
+      "personIds": [],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-1-3"
+          ]
+        },
+        "values": {
+          "legacyScriptureReferences": [
+            "Genesis 1:1"
+          ],
+          "legacyRelativeOrder": 1
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "event",
+    "id": "event-adam-created",
+    "researchStatus": "reviewed",
+    "claims": [
+      {
+        "id": "claim-event-adam-created-description",
+        "subject": "event-adam-created",
+        "predicate": "description",
+        "valueType": "text",
+        "value": "Jehovah forms Adam from the dust of the ground and gives him life.",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 7
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-event-adam-created-date",
+        "subject": "event-adam-created",
+        "predicate": "event-date",
+        "valueType": "date",
+        "value": {
+          "kind": "exact",
+          "year": -4026
+        },
+        "certainty": "established",
+        "evidenceType": "jw-explanation",
+        "sources": [
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 7
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Calendar date from the published JW chronology."
+      }
+    ],
+    "data": {
+      "title": "Creation of Adam",
+      "personIds": [
+        "adam"
+      ],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-jw-chronology",
+            "source-study-3"
+          ]
+        },
+        "values": {
+          "legacyScriptureReferences": [
+            "Genesis 2:7"
+          ],
+          "legacyRelativeOrder": 2
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "event",
+    "id": "event-eve-created",
+    "researchStatus": "reviewed",
+    "claims": [
+      {
+        "id": "claim-event-eve-created-description",
+        "subject": "event-eve-created",
+        "predicate": "description",
+        "valueType": "text",
+        "value": "Jehovah creates the first woman as a helper for Adam.",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 18,
+              "verseEnd": 23
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-event-eve-created-date",
+        "subject": "event-eve-created",
+        "predicate": "event-date",
+        "valueType": "date",
+        "value": {
+          "kind": "relative",
+          "sequenceId": "sequence-creation-noah"
+        },
+        "certainty": "undetermined",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 18,
+              "verseEnd": 23
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "After Adam's creation; no separate calendar date is established."
+      }
+    ],
+    "data": {
+      "title": "Creation of Eve",
+      "personIds": [
+        "adam",
+        "eve"
+      ],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-1-3"
+          ]
+        },
+        "values": {
+          "legacyScriptureReferences": [
+            "Genesis 2:18-23"
+          ],
+          "legacyRelativeOrder": 3
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "event",
+    "id": "event-cain-kills-abel",
+    "researchStatus": "reviewed",
+    "claims": [
+      {
+        "id": "claim-event-cain-kills-abel-description",
+        "subject": "event-cain-kills-abel",
+        "predicate": "description",
+        "valueType": "text",
+        "value": "Cain becomes angry and kills his brother Abel.",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 10
+            }
+          },
+          {
+            "sourceId": "source-hebrews-11",
+            "locator": {
+              "type": "scripture",
+              "book": "Hebrews",
+              "chapter": 11,
+              "verseStart": 4
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-event-cain-kills-abel-date",
+        "subject": "event-cain-kills-abel",
+        "predicate": "event-date",
+        "valueType": "date",
+        "value": {
+          "kind": "relative",
+          "sequenceId": "sequence-creation-noah"
+        },
+        "certainty": "undetermined",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 10
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "The event occurred before Seth's birth, but its exact calendar date is not stated."
+      }
+    ],
+    "data": {
+      "title": "Cain kills Abel",
+      "personIds": [
+        "cain",
+        "abel"
+      ],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-4"
+          ]
+        },
+        "values": {
+          "legacyScriptureReferences": [
+            "Genesis 4:1-10",
+            "Hebrews 11:4"
+          ],
+          "legacyRelativeOrder": 4
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "event",
+    "id": "event-flood-begins",
+    "researchStatus": "reviewed",
+    "claims": [
+      {
+        "id": "claim-event-flood-begins-description",
+        "subject": "event-flood-begins",
+        "predicate": "description",
+        "valueType": "text",
+        "value": "The Flood of Noah's day begins.",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 7,
+              "verseStart": 6,
+              "verseEnd": 24
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-event-flood-begins-date",
+        "subject": "event-flood-begins",
+        "predicate": "event-date",
+        "valueType": "date",
+        "value": {
+          "kind": "exact",
+          "year": -2370
+        },
+        "certainty": "established",
+        "evidenceType": "jw-explanation",
+        "sources": [
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 7,
+              "verseStart": 6,
+              "verseEnd": 24
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Calendar date based on the published JW chronology."
+      }
+    ],
+    "data": {
+      "title": "The Flood begins",
+      "personIds": [
+        "noah",
+        "shem"
+      ],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-jw-chronology",
+            "source-study-3",
+            "source-genesis-6-9"
+          ]
+        },
+        "values": {
+          "legacyScriptureReferences": [
+            "Genesis 7:6-24"
+          ],
+          "legacyRelativeOrder": 5
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "sequence",
+    "id": "sequence-creation-noah",
+    "researchStatus": "draft",
+    "claims": [
+      {
+        "id": "claim-sequence-creation-noah-edge-1",
+        "subject": "sequence-creation-noah",
+        "predicate": "legacy-relative-order",
+        "valueType": "text",
+        "value": "Preserves the starter ordering: Creation of the heavens and the earth precedes Creation of Adam.",
+        "certainty": "uncertain",
+        "evidenceType": "editorial-inference",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 1,
+              "verseStart": 1
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 7
+            }
+          },
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Editorial sequence retained from legacy relativeOrder values 1 and 2; the ordering claim itself was not separately sourced in the starter data."
+      },
+      {
+        "id": "claim-sequence-creation-noah-edge-2",
+        "subject": "sequence-creation-noah",
+        "predicate": "legacy-relative-order",
+        "valueType": "text",
+        "value": "Preserves the starter ordering: Creation of Adam precedes Creation of Eve.",
+        "certainty": "uncertain",
+        "evidenceType": "editorial-inference",
+        "sources": [
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 7
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 18,
+              "verseEnd": 23
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Editorial sequence retained from legacy relativeOrder values 2 and 3; the ordering claim itself was not separately sourced in the starter data."
+      },
+      {
+        "id": "claim-sequence-creation-noah-edge-3",
+        "subject": "sequence-creation-noah",
+        "predicate": "legacy-relative-order",
+        "valueType": "text",
+        "value": "Preserves the starter ordering: Creation of Eve precedes Cain kills Abel.",
+        "certainty": "uncertain",
+        "evidenceType": "editorial-inference",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 18,
+              "verseEnd": 23
+            }
+          },
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 10
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Editorial sequence retained from legacy relativeOrder values 3 and 4; the ordering claim itself was not separately sourced in the starter data."
+      },
+      {
+        "id": "claim-sequence-creation-noah-edge-4",
+        "subject": "sequence-creation-noah",
+        "predicate": "legacy-relative-order",
+        "valueType": "text",
+        "value": "Preserves the starter ordering: Cain kills Abel precedes The Flood begins.",
+        "certainty": "uncertain",
+        "evidenceType": "editorial-inference",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 10
+            }
+          },
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 7,
+              "verseStart": 6,
+              "verseEnd": 24
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Editorial sequence retained from legacy relativeOrder values 4 and 5; the ordering claim itself was not separately sourced in the starter data."
+      }
+    ],
+    "data": {
+      "sequenceType": "historical",
+      "revision": 1,
+      "edges": [
+        {
+          "beforeId": "event-universe-creation",
+          "afterId": "event-adam-created",
+          "claimId": "claim-sequence-creation-noah-edge-1"
+        },
+        {
+          "beforeId": "event-adam-created",
+          "afterId": "event-eve-created",
+          "claimId": "claim-sequence-creation-noah-edge-2"
+        },
+        {
+          "beforeId": "event-eve-created",
+          "afterId": "event-cain-kills-abel",
+          "claimId": "claim-sequence-creation-noah-edge-3"
+        },
+        {
+          "beforeId": "event-cain-kills-abel",
+          "afterId": "event-flood-begins",
+          "claimId": "claim-sequence-creation-noah-edge-4"
+        }
+      ],
+      "extensions": {
+        "values": {
+          "migrationNote": "Ordering preserves the relativeOrder values in the starter dataset; no additional chronology was inferred."
+        }
+      }
+    }
+  }
+]

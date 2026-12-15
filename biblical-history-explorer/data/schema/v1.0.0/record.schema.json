@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://biblical-history-explorer.local/schema/v1.0.0/record.schema.json",
+  "title": "Biblical History Explorer research record v1.0.0",
+  "description": "Versioned, claim-centered contract. Every factual assertion carries its own certainty, evidence type and source citations.",
+  "type": "object",
+  "required": ["schemaVersion", "kind", "id", "researchStatus", "claims", "data"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"},
+    "kind": {"enum": ["person", "relationship", "event", "book", "place", "period", "nation", "empire", "ruler", "polity", "prophecy", "source", "sequence", "artwork", "media"]},
+    "id": {"$ref": "#/$defs/id"},
+    "researchStatus": {"enum": ["draft", "reviewed", "approved"]},
+    "claims": {"type": "array", "items": {"$ref": "#/$defs/claim"}},
+    "data": {"type": "object"},
+    "approval": {"$ref": "#/$defs/approval"}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "extensionReferences": {"type": "object", "propertyNames": {"pattern": "(?:Id|Ids)$"}, "additionalProperties": {"oneOf": [{"$ref": "#/$defs/id"}, {"type": "array", "items": {"$ref": "#/$defs/id"}}]}},
+    "extensionValues": {"oneOf": [{"type": ["string", "number", "boolean", "null"]}, {"type": "array", "items": {"$ref": "#/$defs/extensionValues"}}, {"type": "object", "properties": {"references": {"$ref": "#/$defs/extensionReferences"}}, "patternProperties": {"(?!references$)(?!.*(?:[Ii][Dd][Ss]|[Ii][Dd])$).*": {"$ref": "#/$defs/extensionValues"}}, "additionalProperties": false}]},
+    "extensions": {"type": "object", "properties": {"references": {"$ref": "#/$defs/extensionReferences"}, "values": {"type": "object", "patternProperties": {"(?!.*(?:[Ii][Dd][Ss]|[Ii][Dd])$).*": {"$ref": "#/$defs/extensionValues"}}, "additionalProperties": false}}, "additionalProperties": false},
+    "entityReferenceValue": {"type": "object", "required": ["entityId"], "properties": {"entityId": {"$ref": "#/$defs/id"}}, "additionalProperties": false},
+    "sourceCitation": {
+      "type": "object", "required": ["sourceId", "locator"],
+      "properties": {"sourceId": {"$ref": "#/$defs/id"}, "locator": {"$ref": "#/$defs/locator"}, "quoteOrSummary": {"type": "string", "minLength": 1}},
+      "additionalProperties": false
+    },
+    "locator": {
+      "type": "object", "required": ["type"],
+      "properties": {
+        "type": {"enum": ["scripture", "paragraph", "page", "section", "chapter", "timestamp", "other"]},
+        "book": {"type": "string"}, "chapter": {"type": "integer", "minimum": 1}, "verseStart": {"type": "integer", "minimum": 1}, "verseEnd": {"type": "integer", "minimum": 1},
+        "articleTitle": {"type": "string"}, "paragraph": {"type": "integer", "minimum": 1}, "publicationTitle": {"type": "string"}, "page": {"type": ["integer", "string"]}, "section": {"type": "string"}, "timestamp": {"type": "string"}, "text": {"type": "string"}
+      },
+      "allOf": [
+        {"if": {"properties": {"type": {"const": "scripture"}}, "required": ["type"]}, "then": {"required": ["book", "chapter", "verseStart"]}},
+        {"if": {"properties": {"type": {"const": "paragraph"}}, "required": ["type"]}, "then": {"required": ["articleTitle", "paragraph"]}},
+        {"if": {"properties": {"type": {"const": "page"}}, "required": ["type"]}, "then": {"required": ["publicationTitle", "page"]}},
+        {"if": {"properties": {"type": {"const": "section"}}, "required": ["type"]}, "then": {"required": ["publicationTitle", "section"]}},
+        {"if": {"properties": {"type": {"const": "chapter"}}, "required": ["type"]}, "then": {"required": ["publicationTitle", "chapter"]}},
+        {"if": {"properties": {"type": {"const": "timestamp"}}, "required": ["type"]}, "then": {"required": ["timestamp"]}},
+        {"if": {"properties": {"type": {"const": "other"}}, "required": ["type"]}, "then": {"required": ["text"]}}
+      ],
+      "additionalProperties": false
+    },
+    "claim": {
+      "type": "object", "required": ["id", "subject", "predicate", "valueType", "value", "certainty", "evidenceType", "sources", "researchStatus"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "subject": {"$ref": "#/$defs/id"},
+        "predicate": {"type": "string", "minLength": 1}, "valueType": {"enum": ["text", "number", "boolean", "date", "entity-reference", "structured"]}, "value": {},
+        "certainty": {"enum": ["established", "approximate", "uncertain", "undetermined"]},
+        "evidenceType": {"enum": ["biblical-statement", "biblical-calculation", "jw-explanation", "external-historical-evidence", "editorial-inference"]},
+        "researchStatus": {"enum": ["draft", "reviewed", "approved"]},
+        "approval": {"$ref": "#/$defs/approval"},
+        "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/sourceCitation"}},
+        "note": {"type": "string"}
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {"if": {"properties": {"valueType": {"const": "date"}}, "required": ["valueType"]}, "then": {"properties": {"value": {"$ref": "#/$defs/date"}}}},
+        {"if": {"properties": {"valueType": {"const": "entity-reference"}}, "required": ["valueType"]}, "then": {"properties": {"value": {"$ref": "#/$defs/entityReferenceValue"}}}},
+        {"if": {"properties": {"valueType": {"const": "structured"}}, "required": ["valueType"]}, "then": {"properties": {"value": {"$ref": "#/$defs/extensionValues"}}}},
+        {"if": {"properties": {"valueType": {"const": "text"}}, "required": ["valueType"]}, "then": {"properties": {"value": {"type": "string"}}}},
+        {"if": {"properties": {"valueType": {"const": "number"}}, "required": ["valueType"]}, "then": {"properties": {"value": {"type": "number"}}}},
+        {"if": {"properties": {"valueType": {"const": "boolean"}}, "required": ["valueType"]}, "then": {"properties": {"value": {"type": "boolean"}}}},
+        {"if": {"properties": {"researchStatus": {"const": "approved"}}, "required": ["researchStatus"]}, "then": {"required": ["approval"]}}
+      ]
+    },
+    "endpoint": {
+      "oneOf": [
+        {"type": "object", "required": ["entityId"], "properties": {"entityId": {"$ref": "#/$defs/id"}}, "additionalProperties": false},
+        {"type": "object", "required": ["anonymous", "identityStatus"], "properties": {"anonymous": {"const": true}, "identityStatus": {"enum": ["unnamed", "unidentified", "unknown"]}, "description": {"type": "string"}}, "additionalProperties": false}
+      ]
+    },
+    "date": {
+      "oneOf": [
+        {"type": "object", "required": ["kind", "year"], "properties": {"kind": {"const": "exact"}, "year": {"type": "integer", "not": {"const": 0}}, "month": {"type": "integer", "minimum": 1, "maximum": 12}, "day": {"type": "integer", "minimum": 1, "maximum": 31}, "calendarSystem": {"type": "string"}, "originalCalendarSystem": {"type": "string"}, "originalExpression": {"type": "string"}}, "allOf": [{"if": {"required": ["day"]}, "then": {"required": ["month"]}}], "additionalProperties": false},
+        {"type": "object", "required": ["kind", "year", "basis"], "properties": {"kind": {"const": "approximate"}, "year": {"type": "integer", "not": {"const": 0}}, "month": {"type": "integer", "minimum": 1, "maximum": 12}, "day": {"type": "integer", "minimum": 1, "maximum": 31}, "calendarSystem": {"type": "string"}, "originalCalendarSystem": {"type": "string"}, "basis": {"enum": ["before", "after", "about"]}, "toleranceYears": {"type": "integer", "minimum": 0}, "originalExpression": {"type": "string"}}, "allOf": [{"if": {"required": ["day"]}, "then": {"required": ["month"]}}], "additionalProperties": false},
+        {"type": "object", "required": ["kind", "start", "end"], "properties": {"kind": {"const": "range"}, "start": {"$ref": "#/$defs/calendarPoint"}, "end": {"$ref": "#/$defs/calendarPoint"}, "calendarSystem": {"type": "string"}, "originalCalendarSystem": {"type": "string"}, "originalExpression": {"type": "string"}}, "additionalProperties": false},
+        {"type": "object", "required": ["kind", "certainty"], "properties": {"kind": {"const": "unknown"}, "certainty": {"enum": ["uncertain", "undetermined"]}}, "additionalProperties": false},
+        {"type": "object", "required": ["kind", "sequenceId"], "properties": {"kind": {"const": "relative"}, "sequenceId": {"$ref": "#/$defs/id"}}, "additionalProperties": false},
+        {"type": "object", "required": ["kind", "kingId", "regnalYear", "countingSystem", "calculationMethod", "synchronisms", "calculatedCalendarDate", "uncertainty", "originalExpression"], "properties": {"kind": {"const": "regnal"}, "kingId": {"$ref": "#/$defs/id"}, "regnalYear": {"type": "integer", "minimum": 1}, "countingSystem": {"enum": ["accession-year", "non-accession-year", "unknown"]}, "calculationMethod": {"type": "string", "minLength": 1}, "synchronisms": {"type": "array", "items": {"type": "object", "required": ["otherKingId", "otherRegnalYear", "countingSystem", "relation", "sources"], "properties": {"otherKingId": {"$ref": "#/$defs/id"}, "otherRegnalYear": {"type": "integer", "minimum": 1}, "countingSystem": {"enum": ["accession-year", "non-accession-year", "unknown"]}, "relation": {"enum": ["same-year", "overlap", "before", "after", "corresponds-to"]}, "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/sourceCitation"}}, "note": {"type": "string"}}, "additionalProperties": false}}, "calculatedCalendarDate": {"$ref": "#/$defs/calendarResult"}, "uncertainty": {"type": "object", "required": ["certainty"], "properties": {"certainty": {"enum": ["established", "approximate", "uncertain", "undetermined"]}, "note": {"type": "string"}, "range": {"$ref": "#/$defs/calendarResult"}}, "additionalProperties": false}, "originalExpression": {"type": "string"}}, "additionalProperties": false}
+      ]
+    },
+    "calendarPoint": {"type": "object", "required": ["year"], "properties": {"year": {"type": "integer", "not": {"const": 0}}, "month": {"type": "integer", "minimum": 1, "maximum": 12}, "day": {"type": "integer", "minimum": 1, "maximum": 31}, "calendarSystem": {"type": "string"}}, "allOf": [{"if": {"required": ["day"]}, "then": {"required": ["month"]}}], "additionalProperties": false},
+    "calendarResult": {"oneOf": [{"type": "object", "required": ["kind", "year"], "properties": {"kind": {"const": "exact"}, "year": {"type": "integer", "not": {"const": 0}}, "month": {"type": "integer", "minimum": 1, "maximum": 12}, "day": {"type": "integer", "minimum": 1, "maximum": 31}, "calendarSystem": {"type": "string"}}, "additionalProperties": false}, {"type": "object", "required": ["kind", "year", "basis"], "properties": {"kind": {"const": "approximate"}, "year": {"type": "integer", "not": {"const": 0}}, "basis": {"enum": ["before", "after", "about"]}, "toleranceYears": {"type": "integer", "minimum": 0}, "calendarSystem": {"type": "string"}}, "additionalProperties": false}, {"type": "object", "required": ["kind", "start", "end"], "properties": {"kind": {"const": "range"}, "start": {"$ref": "#/$defs/calendarPoint"}, "end": {"$ref": "#/$defs/calendarPoint"}, "calendarSystem": {"type": "string"}}, "additionalProperties": false}]},
+    "approval": {
+      "type": "object", "required": ["reviewer", "date"],
+      "properties": {"reviewer": {"type": "string", "minLength": 1}, "date": {"type": "string", "format": "date"}, "rationale": {"type": "string"}},
+      "additionalProperties": false
+    },
+    "personData": {
+      "type": "object", "required": ["names", "lifeStart"],
+      "properties": {"names": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}, "lifeStart": {"type": "object", "required": ["kind"], "properties": {"kind": {"enum": ["birth", "creation", "other"]}, "eventId": {"$ref": "#/$defs/id"}}, "additionalProperties": false}, "extensions": {"$ref": "#/$defs/extensions"}},
+      "additionalProperties": false
+    },
+    "relationshipData": {
+      "type": "object", "required": ["type", "endpoints"],
+      "properties": {"type": {"enum": ["biological-father", "biological-mother", "biological-son", "biological-daughter", "husband", "wife", "full-brother", "full-sister", "half-brother", "half-sister", "grandfather", "grandmother", "grandson", "granddaughter", "adoptive-parent", "adopted-child", "guardian", "ward", "other-family", "other"]}, "typeLabel": {"type": "string"}, "endpoints": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/endpoint"}}, "extensions": {"$ref": "#/$defs/extensions"}},
+      "allOf": [{"if": {"properties": {"type": {"enum": ["other", "other-family"]}}, "required": ["type"]}, "then": {"required": ["typeLabel"]}}],
+      "additionalProperties": false
+    },
+    "sourceData": {
+      "type": "object", "required": ["title", "publisher", "type", "url", "publicationDate", "consultedDate"],
+      "properties": {"title": {"type": "string"}, "publisher": {"type": "string"}, "type": {"type": "string"}, "url": {"type": "string", "format": "uri"}, "publicationDate": {"type": ["string", "integer", "null"], "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"}, "consultedDate": {"type": "string", "format": "date"}, "extensions": {"$ref": "#/$defs/extensions"}},
+      "additionalProperties": false
+    },
+    "sequenceData": {
+      "type": "object", "required": ["sequenceType", "edges"],
+      "properties": {"sequenceType": {"enum": ["historical", "prophetic", "book-writing", "other"]}, "revision": {"type": "integer", "minimum": 1}, "supersedesSequenceId": {"$ref": "#/$defs/id"}, "edges": {"type": "array", "items": {"type": "object", "required": ["beforeId", "afterId", "claimId"], "properties": {"beforeId": {"$ref": "#/$defs/id"}, "afterId": {"$ref": "#/$defs/id"}, "claimId": {"$ref": "#/$defs/id"}}, "additionalProperties": false}}, "extensions": {"$ref": "#/$defs/extensions"}},
+      "additionalProperties": false
+    },
+    "namedData": {
+      "type": "object", "required": ["name"],
+      "properties": {"name": {"type": "string", "minLength": 1}, "description": {"type": "string"}, "extensions": {"$ref": "#/$defs/extensions"}},
+      "additionalProperties": false
+    },
+    "eventData": {
+      "type": "object", "required": ["title"],
+      "properties": {"title": {"type": "string", "minLength": 1}, "description": {"type": "string"}, "personIds": {"type": "array", "items": {"$ref": "#/$defs/id"}}, "placeIds": {"type": "array", "items": {"$ref": "#/$defs/id"}}, "periodId": {"$ref": "#/$defs/id"}, "extensions": {"$ref": "#/$defs/extensions"}},
+      "additionalProperties": false
+    },
+    "bookData": {
+      "type": "object", "required": ["name", "canonicalOrder"],
+      "properties": {"name": {"type": "string"}, "canonicalOrder": {"type": "integer", "minimum": 1, "maximum": 66}, "writerIds": {"type": "array", "items": {"$ref": "#/$defs/id"}}, "writingDate": {"$ref": "#/$defs/date"}, "historicalPeriodIds": {"type": "array", "items": {"$ref": "#/$defs/id"}}, "extensions": {"$ref": "#/$defs/extensions"}},
+      "additionalProperties": false
+    },
+    "polityData": {
+      "type": "object", "required": ["name", "polityType"],
+      "properties": {"name": {"type": "string"}, "polityType": {"enum": ["nation", "kingdom", "empire", "ruler", "city-state", "other"]}, "parentPolityId": {"$ref": "#/$defs/id"}, "ruledPolityId": {"$ref": "#/$defs/id"}, "rulerIds": {"type": "array", "items": {"$ref": "#/$defs/id"}}, "extensions": {"$ref": "#/$defs/extensions"}},
+      "additionalProperties": false
+    },
+    "prophecyData": {
+      "type": "object", "required": ["title"],
+      "properties": {"title": {"type": "string"}, "scripturalContext": {"type": "array", "items": {"$ref": "#/$defs/locator"}}, "fulfillmentStatus": {"enum": ["unfulfilled", "fulfilled", "partial", "uncertain", "undetermined"]}, "explanationClaimIds": {"type": "array", "items": {"$ref": "#/$defs/id"}}, "extensions": {"$ref": "#/$defs/extensions"}},
+      "additionalProperties": false
+    },
+    "mediaData": {
+      "type": "object", "required": ["title", "mediaType", "rightsStatus"],
+      "properties": {"title": {"type": "string"}, "mediaType": {"enum": ["image", "audio", "video", "map", "illustration", "other"]}, "rightsStatus": {"enum": ["original", "licensed", "public-domain", "reference-only", "restricted", "unknown"]}, "uri": {"type": "string"}, "attribution": {"type": "string"}, "extensions": {"$ref": "#/$defs/extensions"}},
+      "additionalProperties": false
+    }
+  },
+  "allOf": [
+    {"if": {"properties": {"researchStatus": {"const": "approved"}}, "required": ["researchStatus"]}, "then": {"required": ["approval"]}},
+    {"if": {"properties": {"kind": {"const": "relationship"}}, "required": ["kind"]}, "then": {"properties": {"claims": {"minItems": 1}}}},
+    {"if": {"properties": {"kind": {"const": "person"}}, "required": ["kind"]}, "then": {"properties": {"data": {"$ref": "#/$defs/personData"}}}},
+    {"if": {"properties": {"kind": {"const": "relationship"}}, "required": ["kind"]}, "then": {"properties": {"data": {"$ref": "#/$defs/relationshipData"}}}},
+    {"if": {"properties": {"kind": {"const": "source"}}, "required": ["kind"]}, "then": {"properties": {"data": {"$ref": "#/$defs/sourceData"}}}},
+    {"if": {"properties": {"kind": {"const": "sequence"}}, "required": ["kind"]}, "then": {"properties": {"data": {"$ref": "#/$defs/sequenceData"}}}}
+    ,{"if": {"properties": {"kind": {"const": "event"}}, "required": ["kind"]}, "then": {"properties": {"data": {"$ref": "#/$defs/eventData"}}}}
+    ,{"if": {"properties": {"kind": {"const": "book"}}, "required": ["kind"]}, "then": {"properties": {"data": {"$ref": "#/$defs/bookData"}}}}
+    ,{"if": {"properties": {"kind": {"enum": ["place", "period"]}}, "required": ["kind"]}, "then": {"properties": {"data": {"$ref": "#/$defs/namedData"}}}}
+    ,{"if": {"properties": {"kind": {"enum": ["polity", "nation", "empire", "ruler"]}}, "required": ["kind"]}, "then": {"properties": {"data": {"$ref": "#/$defs/polityData"}}}}
+    ,{"if": {"properties": {"kind": {"const": "prophecy"}}, "required": ["kind"]}, "then": {"properties": {"data": {"$ref": "#/$defs/prophecyData"}}}}
+    ,{"if": {"properties": {"kind": {"enum": ["artwork", "media"]}}, "required": ["kind"]}, "then": {"properties": {"data": {"$ref": "#/$defs/mediaData"}}}}
+  ]
+}

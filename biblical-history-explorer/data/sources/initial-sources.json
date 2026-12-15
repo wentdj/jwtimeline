@@ -1,0 +1,152 @@
+[
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "source",
+    "id": "source-genesis-1-3",
+    "researchStatus": "draft",
+    "claims": [],
+    "data": {
+      "title": "Genesis 1-3",
+      "publisher": "Jehovah's Witnesses",
+      "type": "Bible",
+      "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/1/",
+      "publicationDate": null,
+      "consultedDate": "2026-12-15"
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "source",
+    "id": "source-genesis-4",
+    "researchStatus": "draft",
+    "claims": [],
+    "data": {
+      "title": "Genesis 4",
+      "publisher": "Jehovah's Witnesses",
+      "type": "Bible",
+      "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/4/",
+      "publicationDate": null,
+      "consultedDate": "2026-12-15"
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "source",
+    "id": "source-genesis-5",
+    "researchStatus": "draft",
+    "claims": [],
+    "data": {
+      "title": "Genesis 5",
+      "publisher": "Jehovah's Witnesses",
+      "type": "Bible",
+      "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/5/",
+      "publicationDate": null,
+      "consultedDate": "2026-12-15"
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "source",
+    "id": "source-genesis-6-9",
+    "researchStatus": "draft",
+    "claims": [],
+    "data": {
+      "title": "Genesis 6-9",
+      "publisher": "Jehovah's Witnesses",
+      "type": "Bible",
+      "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/6/",
+      "publicationDate": null,
+      "consultedDate": "2026-12-15"
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "source",
+    "id": "source-genesis-11",
+    "researchStatus": "draft",
+    "claims": [],
+    "data": {
+      "title": "Genesis 11",
+      "publisher": "Jehovah's Witnesses",
+      "type": "Bible",
+      "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/11/",
+      "publicationDate": null,
+      "consultedDate": "2026-12-15"
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "source",
+    "id": "source-jw-chronology",
+    "researchStatus": "draft",
+    "claims": [],
+    "data": {
+      "title": "Chronology",
+      "publisher": "Jehovah's Witnesses",
+      "type": "Insight on the Scriptures",
+      "url": "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Chronology/",
+      "publicationDate": null,
+      "consultedDate": "2026-12-15"
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "source",
+    "id": "source-study-3",
+    "researchStatus": "draft",
+    "claims": [],
+    "data": {
+      "title": "Study Number 3—Measuring Events in the Stream of Time",
+      "publisher": "Jehovah's Witnesses",
+      "type": "Bible study reference",
+      "url": "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Study-Number-3-Measuring-Events-in-the-Stream-of-Time/",
+      "publicationDate": null,
+      "consultedDate": "2026-12-15"
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "source",
+    "id": "source-1-john-3",
+    "researchStatus": "draft",
+    "claims": [],
+    "data": {
+      "title": "1 John 3",
+      "publisher": "Jehovah's Witnesses",
+      "type": "Bible",
+      "url": "https://www.jw.org/en/library/bible/nwt/books/1-john/3/",
+      "publicationDate": null,
+      "consultedDate": "2026-12-15"
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "source",
+    "id": "source-hebrews-11",
+    "researchStatus": "draft",
+    "claims": [],
+    "data": {
+      "title": "Hebrews 11",
+      "publisher": "Jehovah's Witnesses",
+      "type": "Bible",
+      "url": "https://www.jw.org/en/library/bible/nwt/books/hebrews/11/",
+      "publicationDate": null,
+      "consultedDate": "2026-12-15"
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "source",
+    "id": "source-2-peter-2",
+    "researchStatus": "draft",
+    "claims": [],
+    "data": {
+      "title": "2 Peter 2",
+      "publisher": "Jehovah's Witnesses",
+      "type": "Bible",
+      "url": "https://wol.jw.org/en/wol/b/r1/lp-e/nwt/61/2",
+      "publicationDate": null,
+      "consultedDate": "2026-12-15"
+    }
+  }
+]

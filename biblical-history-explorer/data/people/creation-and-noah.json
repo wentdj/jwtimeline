@@ -1,0 +1,1887 @@
+[
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "person",
+    "id": "adam",
+    "researchStatus": "reviewed",
+    "claims": [
+      {
+        "id": "claim-adam-name",
+        "subject": "adam",
+        "predicate": "name",
+        "valueType": "text",
+        "value": "Adam",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 1,
+              "verseStart": 26,
+              "verseEnd": 28
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-adam-description",
+        "subject": "adam",
+        "predicate": "description",
+        "valueType": "text",
+        "value": "The first human created by Jehovah.",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 1,
+              "verseStart": 26,
+              "verseEnd": 28
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 7
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 3,
+              "verseStart": 20
+            }
+          },
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 3,
+              "verseEnd": 5
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-adam-life-start",
+        "subject": "adam",
+        "predicate": "life-start",
+        "valueType": "entity-reference",
+        "value": {
+          "entityId": "event-adam-created"
+        },
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 1,
+              "verseStart": 26,
+              "verseEnd": 28
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-adam-birth",
+        "subject": "adam",
+        "predicate": "birth-date",
+        "valueType": "date",
+        "value": {
+          "kind": "exact",
+          "year": -4026
+        },
+        "certainty": "established",
+        "evidenceType": "jw-explanation",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 3,
+              "verseEnd": 5
+            }
+          },
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 1,
+              "verseStart": 26,
+              "verseEnd": 28
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 7
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 3,
+              "verseStart": 20
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Calendar date derived from the published JW chronology."
+      },
+      {
+        "id": "claim-adam-death",
+        "subject": "adam",
+        "predicate": "death-date",
+        "valueType": "date",
+        "value": {
+          "kind": "exact",
+          "year": -3096
+        },
+        "certainty": "established",
+        "evidenceType": "biblical-calculation",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 3,
+              "verseEnd": 5
+            }
+          },
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 1,
+              "verseStart": 26,
+              "verseEnd": 28
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 7
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 3,
+              "verseStart": 20
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Calculated from the published creation date and stated lifespan of 930 years."
+      },
+      {
+        "id": "claim-adam-lifespan",
+        "subject": "adam",
+        "predicate": "lifespan",
+        "valueType": "structured",
+        "value": {
+          "years": 930
+        },
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 3,
+              "verseEnd": 5
+            }
+          },
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 1,
+              "verseStart": 26,
+              "verseEnd": 28
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 7
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 3,
+              "verseStart": 20
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "names": [
+        "Adam"
+      ],
+      "lifeStart": {
+        "kind": "creation",
+        "eventId": "event-adam-created"
+      },
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-5",
+            "source-jw-chronology",
+            "source-study-3"
+          ]
+        },
+        "values": {
+          "legacyCategory": "biblical-person",
+          "legacyScriptureReferences": [
+            "Genesis 1:26-28",
+            "Genesis 2:7",
+            "Genesis 3:20",
+            "Genesis 5:3-5"
+          ],
+          "legacyArtwork": null
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "person",
+    "id": "eve",
+    "researchStatus": "reviewed",
+    "claims": [
+      {
+        "id": "claim-eve-name",
+        "subject": "eve",
+        "predicate": "name",
+        "valueType": "text",
+        "value": "Eve",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 18,
+              "verseEnd": 23
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-eve-description",
+        "subject": "eve",
+        "predicate": "description",
+        "valueType": "text",
+        "value": "The first woman, created as a helper and companion for Adam.",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 18,
+              "verseEnd": 23
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 3,
+              "verseStart": 20
+            }
+          },
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 2
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-eve-life-start",
+        "subject": "eve",
+        "predicate": "life-start",
+        "valueType": "entity-reference",
+        "value": {
+          "entityId": "event-eve-created"
+        },
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 18,
+              "verseEnd": 23
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-eve-birth",
+        "subject": "eve",
+        "predicate": "birth-date",
+        "valueType": "date",
+        "value": {
+          "kind": "unknown",
+          "certainty": "undetermined"
+        },
+        "certainty": "undetermined",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 18,
+              "verseEnd": 23
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 3,
+              "verseStart": 20
+            }
+          },
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 2
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-eve-death",
+        "subject": "eve",
+        "predicate": "death-date",
+        "valueType": "date",
+        "value": {
+          "kind": "unknown",
+          "certainty": "undetermined"
+        },
+        "certainty": "undetermined",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 18,
+              "verseEnd": 23
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 3,
+              "verseStart": 20
+            }
+          },
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 2
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-eve-lifespan",
+        "subject": "eve",
+        "predicate": "lifespan",
+        "valueType": "structured",
+        "value": {
+          "years": null
+        },
+        "certainty": "undetermined",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 18,
+              "verseEnd": 23
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 3,
+              "verseStart": 20
+            }
+          },
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 2
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "names": [
+        "Eve"
+      ],
+      "lifeStart": {
+        "kind": "creation",
+        "eventId": "event-eve-created"
+      },
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-1-3",
+            "source-genesis-4"
+          ]
+        },
+        "values": {
+          "legacyCategory": "biblical-person",
+          "legacyScriptureReferences": [
+            "Genesis 2:18-23",
+            "Genesis 3:20",
+            "Genesis 4:1-2"
+          ],
+          "legacyArtwork": null
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "person",
+    "id": "cain",
+    "researchStatus": "reviewed",
+    "claims": [
+      {
+        "id": "claim-cain-name",
+        "subject": "cain",
+        "predicate": "name",
+        "valueType": "text",
+        "value": "Cain",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 17
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-cain-description",
+        "subject": "cain",
+        "predicate": "description",
+        "valueType": "text",
+        "value": "The first son of Adam and Eve mentioned in the account; he killed his brother Abel.",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 17
+            }
+          },
+          {
+            "sourceId": "source-1-john-3",
+            "locator": {
+              "type": "scripture",
+              "book": "1 John",
+              "chapter": 3,
+              "verseStart": 12
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-cain-life-start",
+        "subject": "cain",
+        "predicate": "life-start",
+        "valueType": "text",
+        "value": "birth",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 17
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-cain-birth",
+        "subject": "cain",
+        "predicate": "birth-date",
+        "valueType": "date",
+        "value": {
+          "kind": "unknown",
+          "certainty": "undetermined"
+        },
+        "certainty": "undetermined",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 17
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-cain-death",
+        "subject": "cain",
+        "predicate": "death-date",
+        "valueType": "date",
+        "value": {
+          "kind": "unknown",
+          "certainty": "undetermined"
+        },
+        "certainty": "undetermined",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 17
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-cain-lifespan",
+        "subject": "cain",
+        "predicate": "lifespan",
+        "valueType": "structured",
+        "value": {
+          "years": null
+        },
+        "certainty": "undetermined",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 17
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "names": [
+        "Cain"
+      ],
+      "lifeStart": {
+        "kind": "birth"
+      },
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-4"
+          ]
+        },
+        "values": {
+          "legacyCategory": "biblical-person",
+          "legacyScriptureReferences": [
+            "Genesis 4:1-17",
+            "1 John 3:12"
+          ],
+          "legacyArtwork": null
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "person",
+    "id": "abel",
+    "researchStatus": "reviewed",
+    "claims": [
+      {
+        "id": "claim-abel-name",
+        "subject": "abel",
+        "predicate": "name",
+        "valueType": "text",
+        "value": "Abel",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 2,
+              "verseEnd": 10
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-abel-description",
+        "subject": "abel",
+        "predicate": "description",
+        "valueType": "text",
+        "value": "Son of Adam and Eve, killed by his brother Cain.",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 2,
+              "verseEnd": 10
+            }
+          },
+          {
+            "sourceId": "source-hebrews-11",
+            "locator": {
+              "type": "scripture",
+              "book": "Hebrews",
+              "chapter": 11,
+              "verseStart": 4
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-abel-life-start",
+        "subject": "abel",
+        "predicate": "life-start",
+        "valueType": "text",
+        "value": "birth",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 2,
+              "verseEnd": 10
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-abel-birth",
+        "subject": "abel",
+        "predicate": "birth-date",
+        "valueType": "date",
+        "value": {
+          "kind": "unknown",
+          "certainty": "undetermined"
+        },
+        "certainty": "undetermined",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 2,
+              "verseEnd": 10
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-abel-death",
+        "subject": "abel",
+        "predicate": "death-date",
+        "valueType": "date",
+        "value": {
+          "kind": "unknown",
+          "certainty": "undetermined"
+        },
+        "certainty": "undetermined",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 2,
+              "verseEnd": 10
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-abel-lifespan",
+        "subject": "abel",
+        "predicate": "lifespan",
+        "valueType": "structured",
+        "value": {
+          "years": null
+        },
+        "certainty": "undetermined",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 2,
+              "verseEnd": 10
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "names": [
+        "Abel"
+      ],
+      "lifeStart": {
+        "kind": "birth"
+      },
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-4"
+          ]
+        },
+        "values": {
+          "legacyCategory": "biblical-person",
+          "legacyScriptureReferences": [
+            "Genesis 4:2-10",
+            "Hebrews 11:4"
+          ],
+          "legacyArtwork": null
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "person",
+    "id": "seth",
+    "researchStatus": "reviewed",
+    "claims": [
+      {
+        "id": "claim-seth-name",
+        "subject": "seth",
+        "predicate": "name",
+        "valueType": "text",
+        "value": "Seth",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 25
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-seth-description",
+        "subject": "seth",
+        "predicate": "description",
+        "valueType": "text",
+        "value": "Son of Adam and Eve, born when Adam was 130 years old.",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 25
+            }
+          },
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 3,
+              "verseEnd": 8
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-seth-life-start",
+        "subject": "seth",
+        "predicate": "life-start",
+        "valueType": "text",
+        "value": "birth",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 25
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-seth-birth",
+        "subject": "seth",
+        "predicate": "birth-date",
+        "valueType": "date",
+        "value": {
+          "kind": "exact",
+          "year": -3896
+        },
+        "certainty": "established",
+        "evidenceType": "biblical-calculation",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 3,
+              "verseEnd": 8
+            }
+          },
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          },
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 25
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Calculated from Adam's creation date and the age given at Seth's birth."
+      },
+      {
+        "id": "claim-seth-death",
+        "subject": "seth",
+        "predicate": "death-date",
+        "valueType": "date",
+        "value": {
+          "kind": "exact",
+          "year": -2984
+        },
+        "certainty": "established",
+        "evidenceType": "biblical-calculation",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 3,
+              "verseEnd": 8
+            }
+          },
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          },
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 25
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Calculated from Seth's birth date and stated lifespan of 912 years."
+      },
+      {
+        "id": "claim-seth-lifespan",
+        "subject": "seth",
+        "predicate": "lifespan",
+        "valueType": "structured",
+        "value": {
+          "years": 912
+        },
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 3,
+              "verseEnd": 8
+            }
+          },
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          },
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 25
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "names": [
+        "Seth"
+      ],
+      "lifeStart": {
+        "kind": "birth"
+      },
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-5",
+            "source-jw-chronology",
+            "source-study-3"
+          ]
+        },
+        "values": {
+          "legacyCategory": "biblical-person",
+          "legacyScriptureReferences": [
+            "Genesis 4:25",
+            "Genesis 5:3-8"
+          ],
+          "legacyArtwork": null
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "person",
+    "id": "noah",
+    "researchStatus": "reviewed",
+    "claims": [
+      {
+        "id": "claim-noah-name",
+        "subject": "noah",
+        "predicate": "name",
+        "valueType": "text",
+        "value": "Noah",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 28,
+              "verseEnd": 32
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-noah-description",
+        "subject": "noah",
+        "predicate": "description",
+        "valueType": "text",
+        "value": "A righteous man who walked with God and built the ark before the Flood.",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 28,
+              "verseEnd": 32
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 6,
+              "verseStart": 8,
+              "verseEnd": 22
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 7,
+              "verseStart": 6
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 9,
+              "verseStart": 28,
+              "verseEnd": 29
+            }
+          },
+          {
+            "sourceId": "source-2-peter-2",
+            "locator": {
+              "type": "scripture",
+              "book": "2 Peter",
+              "chapter": 2,
+              "verseStart": 5
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-noah-life-start",
+        "subject": "noah",
+        "predicate": "life-start",
+        "valueType": "text",
+        "value": "birth",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 28,
+              "verseEnd": 32
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-noah-birth",
+        "subject": "noah",
+        "predicate": "birth-date",
+        "valueType": "date",
+        "value": {
+          "kind": "exact",
+          "year": -2970
+        },
+        "certainty": "established",
+        "evidenceType": "jw-explanation",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 28,
+              "verseEnd": 32
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 6,
+              "verseStart": 8,
+              "verseEnd": 22
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 7,
+              "verseStart": 6
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 9,
+              "verseStart": 28,
+              "verseEnd": 29
+            }
+          },
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Calendar date shown in the published JW chronological chart."
+      },
+      {
+        "id": "claim-noah-death",
+        "subject": "noah",
+        "predicate": "death-date",
+        "valueType": "date",
+        "value": {
+          "kind": "exact",
+          "year": -2020
+        },
+        "certainty": "established",
+        "evidenceType": "biblical-calculation",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 28,
+              "verseEnd": 32
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 6,
+              "verseStart": 8,
+              "verseEnd": 22
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 7,
+              "verseStart": 6
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 9,
+              "verseStart": 28,
+              "verseEnd": 29
+            }
+          },
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Calculated from Noah's birth date and stated lifespan of 950 years."
+      },
+      {
+        "id": "claim-noah-lifespan",
+        "subject": "noah",
+        "predicate": "lifespan",
+        "valueType": "structured",
+        "value": {
+          "years": 950
+        },
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 28,
+              "verseEnd": 32
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 6,
+              "verseStart": 8,
+              "verseEnd": 22
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 7,
+              "verseStart": 6
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 9,
+              "verseStart": 28,
+              "verseEnd": 29
+            }
+          },
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "names": [
+        "Noah"
+      ],
+      "lifeStart": {
+        "kind": "birth"
+      },
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-5",
+            "source-genesis-6-9",
+            "source-jw-chronology",
+            "source-study-3"
+          ]
+        },
+        "values": {
+          "legacyCategory": "biblical-person",
+          "legacyScriptureReferences": [
+            "Genesis 5:28-32",
+            "Genesis 6:8-22",
+            "Genesis 7:6",
+            "Genesis 9:28-29",
+            "2 Peter 2:5"
+          ],
+          "legacyArtwork": null
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "person",
+    "id": "shem",
+    "researchStatus": "reviewed",
+    "claims": [
+      {
+        "id": "claim-shem-name",
+        "subject": "shem",
+        "predicate": "name",
+        "valueType": "text",
+        "value": "Shem",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 32
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-shem-description",
+        "subject": "shem",
+        "predicate": "description",
+        "valueType": "text",
+        "value": "One of Noah's three sons and an ancestor in the line leading to Abraham.",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 32
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 7,
+              "verseStart": 13
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 9,
+              "verseStart": 18,
+              "verseEnd": 27
+            }
+          },
+          {
+            "sourceId": "source-genesis-11",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 11,
+              "verseStart": 10,
+              "verseEnd": 11
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-shem-life-start",
+        "subject": "shem",
+        "predicate": "life-start",
+        "valueType": "text",
+        "value": "birth",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 32
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      },
+      {
+        "id": "claim-shem-birth",
+        "subject": "shem",
+        "predicate": "birth-date",
+        "valueType": "date",
+        "value": {
+          "kind": "exact",
+          "year": -2468
+        },
+        "certainty": "established",
+        "evidenceType": "biblical-calculation",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 32
+            }
+          },
+          {
+            "sourceId": "source-genesis-11",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 11,
+              "verseStart": 10,
+              "verseEnd": 11
+            }
+          },
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 7,
+              "verseStart": 13
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 9,
+              "verseStart": 18,
+              "verseEnd": 27
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Calendar date shown in the published JW chronological chart; Genesis 11:10 gives the age relationship used in the chronology."
+      },
+      {
+        "id": "claim-shem-death",
+        "subject": "shem",
+        "predicate": "death-date",
+        "valueType": "date",
+        "value": {
+          "kind": "exact",
+          "year": -1868
+        },
+        "certainty": "established",
+        "evidenceType": "biblical-calculation",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 32
+            }
+          },
+          {
+            "sourceId": "source-genesis-11",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 11,
+              "verseStart": 10,
+              "verseEnd": 11
+            }
+          },
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 7,
+              "verseStart": 13
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 9,
+              "verseStart": 18,
+              "verseEnd": 27
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Calculated from Shem's birth date and stated lifespan of 600 years."
+      },
+      {
+        "id": "claim-shem-lifespan",
+        "subject": "shem",
+        "predicate": "lifespan",
+        "valueType": "structured",
+        "value": {
+          "years": 600
+        },
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 32
+            }
+          },
+          {
+            "sourceId": "source-genesis-11",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 11,
+              "verseStart": 10,
+              "verseEnd": 11
+            }
+          },
+          {
+            "sourceId": "source-jw-chronology",
+            "locator": {
+              "type": "section",
+              "publicationTitle": "Insight on the Scriptures",
+              "section": "Chronology"
+            }
+          },
+          {
+            "sourceId": "source-study-3",
+            "locator": {
+              "type": "other",
+              "text": "Study Number 3—Measuring Events in the Stream of Time (the legacy record supplied no narrower paragraph or page locator)"
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 7,
+              "verseStart": 13
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 9,
+              "verseStart": 18,
+              "verseEnd": 27
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "names": [
+        "Shem"
+      ],
+      "lifeStart": {
+        "kind": "birth"
+      },
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-5",
+            "source-genesis-11",
+            "source-jw-chronology",
+            "source-study-3"
+          ]
+        },
+        "values": {
+          "legacyCategory": "biblical-person",
+          "legacyScriptureReferences": [
+            "Genesis 5:32",
+            "Genesis 7:13",
+            "Genesis 9:18-27",
+            "Genesis 11:10-11"
+          ],
+          "legacyArtwork": null
+        }
+      }
+    }
+  }
+]

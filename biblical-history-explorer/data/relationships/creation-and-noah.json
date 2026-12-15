@@ -1,0 +1,556 @@
+[
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "relationship",
+    "id": "rel-adam-eve-spouse",
+    "researchStatus": "draft",
+    "claims": [
+      {
+        "id": "claim-rel-adam-eve-spouse-relationship",
+        "subject": "rel-adam-eve-spouse",
+        "predicate": "relationship-type",
+        "valueType": "text",
+        "value": "husband",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 2,
+              "verseStart": 22,
+              "verseEnd": 24
+            }
+          },
+          {
+            "sourceId": "source-genesis-1-3",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 3,
+              "verseStart": 20
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "type": "husband",
+      "endpoints": [
+        {
+          "entityId": "adam"
+        },
+        {
+          "entityId": "eve"
+        }
+      ],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-1-3"
+          ]
+        },
+        "values": {
+          "legacyRelationshipType": "spouse"
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "relationship",
+    "id": "rel-adam-cain-parent",
+    "researchStatus": "draft",
+    "claims": [
+      {
+        "id": "claim-rel-adam-cain-parent-relationship",
+        "subject": "rel-adam-cain-parent",
+        "predicate": "relationship-type",
+        "valueType": "text",
+        "value": "biological-father",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "type": "biological-father",
+      "endpoints": [
+        {
+          "entityId": "adam"
+        },
+        {
+          "entityId": "cain"
+        }
+      ],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-4"
+          ]
+        },
+        "values": {
+          "legacyRelationshipType": "parent"
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "relationship",
+    "id": "rel-eve-cain-parent",
+    "researchStatus": "draft",
+    "claims": [
+      {
+        "id": "claim-rel-eve-cain-parent-relationship",
+        "subject": "rel-eve-cain-parent",
+        "predicate": "relationship-type",
+        "valueType": "text",
+        "value": "biological-mother",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "type": "biological-mother",
+      "endpoints": [
+        {
+          "entityId": "eve"
+        },
+        {
+          "entityId": "cain"
+        }
+      ],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-4"
+          ]
+        },
+        "values": {
+          "legacyRelationshipType": "parent"
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "relationship",
+    "id": "rel-adam-abel-parent",
+    "researchStatus": "draft",
+    "claims": [
+      {
+        "id": "claim-rel-adam-abel-parent-relationship",
+        "subject": "rel-adam-abel-parent",
+        "predicate": "relationship-type",
+        "valueType": "text",
+        "value": "biological-father",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 2
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "type": "biological-father",
+      "endpoints": [
+        {
+          "entityId": "adam"
+        },
+        {
+          "entityId": "abel"
+        }
+      ],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-4"
+          ]
+        },
+        "values": {
+          "legacyRelationshipType": "parent"
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "relationship",
+    "id": "rel-eve-abel-parent",
+    "researchStatus": "draft",
+    "claims": [
+      {
+        "id": "claim-rel-eve-abel-parent-relationship",
+        "subject": "rel-eve-abel-parent",
+        "predicate": "relationship-type",
+        "valueType": "text",
+        "value": "biological-mother",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 2
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "type": "biological-mother",
+      "endpoints": [
+        {
+          "entityId": "eve"
+        },
+        {
+          "entityId": "abel"
+        }
+      ],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-4"
+          ]
+        },
+        "values": {
+          "legacyRelationshipType": "parent"
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "relationship",
+    "id": "rel-adam-seth-parent",
+    "researchStatus": "draft",
+    "claims": [
+      {
+        "id": "claim-rel-adam-seth-parent-relationship",
+        "subject": "rel-adam-seth-parent",
+        "predicate": "relationship-type",
+        "valueType": "text",
+        "value": "biological-father",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 25
+            }
+          },
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 3
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "type": "biological-father",
+      "endpoints": [
+        {
+          "entityId": "adam"
+        },
+        {
+          "entityId": "seth"
+        }
+      ],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-4",
+            "source-genesis-5"
+          ]
+        },
+        "values": {
+          "legacyRelationshipType": "parent"
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "relationship",
+    "id": "rel-eve-seth-parent",
+    "researchStatus": "draft",
+    "claims": [
+      {
+        "id": "claim-rel-eve-seth-parent-relationship",
+        "subject": "rel-eve-seth-parent",
+        "predicate": "relationship-type",
+        "valueType": "text",
+        "value": "biological-mother",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 25
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "type": "biological-mother",
+      "endpoints": [
+        {
+          "entityId": "eve"
+        },
+        {
+          "entityId": "seth"
+        }
+      ],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-4"
+          ]
+        },
+        "values": {
+          "legacyRelationshipType": "parent"
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "relationship",
+    "id": "rel-cain-abel-sibling",
+    "researchStatus": "draft",
+    "claims": [
+      {
+        "id": "claim-rel-cain-abel-sibling-relationship",
+        "subject": "rel-cain-abel-sibling",
+        "predicate": "relationship-type",
+        "valueType": "text",
+        "value": "full-brother",
+        "certainty": "established",
+        "evidenceType": "biblical-calculation",
+        "sources": [
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 2
+            }
+          },
+          {
+            "sourceId": "source-genesis-4",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 4,
+              "verseStart": 8
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "The legacy type was ?brother?; ?full-brother? is a deduction from the cited account identifying both Adam and Eve as parents. This claim remains draft for review."
+      }
+    ],
+    "data": {
+      "type": "full-brother",
+      "endpoints": [
+        {
+          "entityId": "cain"
+        },
+        {
+          "entityId": "abel"
+        }
+      ],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-4"
+          ]
+        },
+        "values": {
+          "legacyRelationshipType": "brother"
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "relationship",
+    "id": "rel-noah-shem-parent",
+    "researchStatus": "draft",
+    "claims": [
+      {
+        "id": "claim-rel-noah-shem-parent-relationship",
+        "subject": "rel-noah-shem-parent",
+        "predicate": "relationship-type",
+        "valueType": "text",
+        "value": "biological-father",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-5",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 5,
+              "verseStart": 32
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 7,
+              "verseStart": 13
+            }
+          }
+        ],
+        "researchStatus": "draft"
+      }
+    ],
+    "data": {
+      "type": "biological-father",
+      "endpoints": [
+        {
+          "entityId": "noah"
+        },
+        {
+          "entityId": "shem"
+        }
+      ],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-5",
+            "source-genesis-6-9"
+          ]
+        },
+        "values": {
+          "legacyRelationshipType": "parent"
+        }
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "kind": "relationship",
+    "id": "rel-noah-unnamed-wife",
+    "researchStatus": "draft",
+    "claims": [
+      {
+        "id": "claim-rel-noah-unnamed-wife-relationship",
+        "subject": "rel-noah-unnamed-wife",
+        "predicate": "relationship-type",
+        "valueType": "text",
+        "value": "wife",
+        "certainty": "established",
+        "evidenceType": "biblical-statement",
+        "sources": [
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 6,
+              "verseStart": 18
+            }
+          },
+          {
+            "sourceId": "source-genesis-6-9",
+            "locator": {
+              "type": "scripture",
+              "book": "Genesis",
+              "chapter": 7,
+              "verseStart": 7
+            }
+          }
+        ],
+        "researchStatus": "draft",
+        "note": "Noah's wife is mentioned but not named. This is an anonymous relationship endpoint, not a missing person record."
+      }
+    ],
+    "data": {
+      "type": "wife",
+      "endpoints": [
+        {
+          "anonymous": true,
+          "identityStatus": "unnamed",
+          "description": "Noah's unnamed wife; the starter record does not identify her by name."
+        },
+        {
+          "entityId": "noah"
+        }
+      ],
+      "extensions": {
+        "references": {
+          "legacySourceIds": [
+            "source-genesis-6-9"
+          ]
+        },
+        "values": {
+          "legacyRelationshipType": "spouse",
+          "legacyRelationshipNote": "Noah's wife is mentioned but not named. This is an anonymous relationship endpoint, not a missing person record."
+        }
+      }
+    }
+  }
+]
